@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دعوة زفاف صالح ورزان | الخميس 10 ديسمبر 2026</title>
+  
+  <!-- خطوط عربية ملكية من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundy: {
+              DEFAULT: '#6B0F1A',
+              deep: '#3B0409',
+              darkest: '#1A0103',
+              velvet: '#4A0404',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F8EEBD',
+              deep: '#AA771C',
+              dark: '#7A5510',
+            }
+          },
+          fontFamily: {
+            calligraphy: ['"Aref Ruqaa"', 'serif'],
+            serifAr: ['"Amiri"', 'serif'],
+            sansAr: ['"Cairo"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --gold-gradient: linear-gradient(135deg, #F8EEBD 0%, #D4AF37 50%, #AA771C 100%);
+      --gold-foil: linear-gradient(120deg, #FFF6D6 0%, #E2BE46 30%, #D4AF37 50%, #F5E296 70%, #996515 100%);
+      --light-x: 50%;
+      --light-y: 35%;
+    }
+
+    body {
+      background-color: #1A0103;
+      font-family: 'Cairo', sans-serif;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+      color: #FDFBF7;
+    }
+
+    .font-calligraphy { font-family: 'Aref Ruqaa', serif; }
+    .font-serif-ar { font-family: 'Amiri', serif; }
+
+    .text-gold-foil {
+      background: var(--gold-foil);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 25px rgba(212, 175, 55, 0.45);
+    }
+
+    /* ==================== أنظمة الإضاءة التفاعلية الفاخرة ==================== */
+    
+    /* 1. شعاعا الضوء المسرحي العلويين المتمايلين */
+    .spotlight-beam-left {
+      position: fixed;
+      top: -120px;
+      left: 12%;
+      width: 320px;
+      height: 95vh;
+      transform-origin: top center;
+      background: linear-gradient(180deg, rgba(248, 238, 189, 0.38) 0%, rgba(212, 175, 55, 0.16) 45%, transparent 80%);
+      filter: blur(45px);
+      animation: swayLeft 13s ease-in-out infinite alternate;
+      pointer-events: none;
+      z-index: 35;
+      mix-blend-mode: screen;
+    }
+
+    .spotlight-beam-right {
+      position: fixed;
+      top: -120px;
+      right: 12%;
+      width: 320px;
+      height: 95vh;
+      transform-origin: top center;
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.34) 0%, rgba(248, 238, 189, 0.14) 50%, transparent 80%);
+      filter: blur(45px);
+      animation: swayRight 15s ease-in-out infinite alternate;
+      pointer-events: none;
+      z-index: 35;
+      mix-blend-mode: screen;
+    }
+
+    @keyframes swayLeft {
+      0% { transform: rotate(-7deg); }
+      100% { transform: rotate(11deg); }
+    }
+    @keyframes swayRight {
+      0% { transform: rotate(8deg); }
+      100% { transform: rotate(-10deg); }
+    }
+
+    /* 2. هالة ضوء الشموع التفاعلية التي تتبع الماوس واللمس وتضيء المحتوى والورود */
+    .interactive-candle-glow {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 38;
+      mix-blend-mode: screen;
+      background: radial-gradient(
+        circle 400px at var(--light-x) var(--light-y),
+        rgba(255, 243, 196, 0.45) 0%,
+        rgba(212, 175, 55, 0.28) 32%,
+        rgba(107, 15, 26, 0.12) 65%,
+        transparent 85%
+      );
+      transition: background 0.04s ease-out;
+    }
+
+    /* وميض الشموع الحيوي */
+    @keyframes candleFlicker {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 1; }
+      70% { opacity: 0.92; }
+      85% { opacity: 0.98; }
+    }
+    .candle-flicker {
+      animation: candleFlicker 3s ease-in-out infinite;
+    }
+
+    /* الستائر الملكية */
+    .curtain-panel {
+      transition: transform 1.5s cubic-bezier(0.77, 0, 0.175, 1);
+      will-change: transform;
+      background: radial-gradient(circle at 50% 30%, #7A111F 0%, #4A0404 50%, #200103 100%);
+      box-shadow: inset 0 0 110px rgba(0,0,0,0.92);
+    }
+    .curtain-opened .curtain-left {
+      transform: translateX(-105%) scaleX(0.85);
+    }
+    .curtain-opened .curtain-right {
+      transform: translateX(105%) scaleX(0.85);
+    }
+    .curtain-opened .wax-seal-wrapper {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(1.3);
+      pointer-events: none;
+    }
+
+    /* حركة التنفس الحيّة للعروسين */
+    @keyframes livingPortraitMotion {
+      0%, 100% {
+        transform: scale(1.02) translateY(0px);
+        filter: brightness(0.92) contrast(1.05);
+      }
+      50% {
+        transform: scale(1.05) translateY(-5px);
+        filter: brightness(1.0) contrast(1.08);
+      }
+    }
+    .animate-living-portrait {
+      animation: livingPortraitMotion 12s ease-in-out infinite;
+      will-change: transform, filter;
+    }
+
+    /* الختم الشمعي الملكي */
+    .wax-seal {
+      background: radial-gradient(circle at 35% 30%, #FFF2B2 0%, #D4AF37 40%, #8C5D0D 85%, #4A3004 100%);
+      box-shadow: 0 16px 50px rgba(0,0,0,0.85), 0 0 45px rgba(212, 175, 55, 0.65);
+      border: 3px solid #FFF3C4;
+    }
+
+    .royal-border {
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 25px 70px rgba(0,0,0,0.85), 0 0 35px rgba(107, 15, 26, 0.6);
+    }
+  </style>
+</head>
+<body class="relative min-h-screen">
+
+  <!-- ==================== طبقات الإضاءة التفاعلية ==================== -->
+  <div class="spotlight-beam-left"></div>
+  <div class="spotlight-beam-right"></div>
+  <canvas id="bokehCanvas" class="fixed inset-0 pointer-events-none z-30"></canvas>
+  <div id="interactiveGlow" class="interactive-candle-glow candle-flicker"></div>
+
+  <!-- ==================== شاشة الستائر الملكية والختم ==================== -->
+  <div id="curtainContainer" class="fixed inset-0 z-50 flex cursor-pointer select-none overflow-hidden" onclick="openCurtains()">
+    <div id="curtainFlare" class="pointer-events-none absolute inset-0 z-40 opacity-0 transition-all duration-1000 ease-out"
+         style="background: radial-gradient(circle at 50% 50%, rgba(255,244,200,0.9) 0%, rgba(212,175,55,0.4) 40%, transparent 75%);"></div>
+
+    <!-- الستارة اليمنى -->
+    <div class="curtain-panel curtain-right relative w-1/2 h-full border-l border-gold/40">
+      <div class="absolute inset-0 bg-gradient-to-l from-black/65 via-transparent to-black/45"></div>
+      <div class="absolute left-0 top-0 bottom-0 w-3.5 bg-gradient-to-l from-gold-deep via-gold-light to-gold-deep opacity-85 shadow-[0_0_20px_rgba(212,175,55,0.7)]"></div>
+    </div>
+
+    <!-- الستارة اليسرى -->
+    <div class="curtain-panel curtain-left relative w-1/2 h-full border-r border-gold/40">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/65 via-transparent to-black/45"></div>
+      <div class="absolute right-0 top-0 bottom-0 w-3.5 bg-gradient-to-r from-gold-deep via-gold-light to-gold-deep opacity-85 shadow-[0_0_20px_rgba(212,175,55,0.7)]"></div>
+    </div>
+
+    <!-- الختم الملكي -->
+    <div class="wax-seal-wrapper absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-40 transition-all duration-700 ease-out flex flex-col items-center">
+      <div class="wax-seal w-36 h-36 sm:w-44 sm:h-44 rounded-full flex flex-col items-center justify-center p-3 text-center cursor-pointer transform hover:scale-105 transition-transform duration-300">
+        <svg class="w-8 h-8 text-burgundy-deep mb-1 drop-shadow" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L15 8L21 9L17 14L18 20L12 17L6 20L7 14L3 9L9 8L12 2Z" />
+        </svg>
+        <span class="font-calligraphy text-2xl sm:text-3xl font-bold text-burgundy-darkest drop-shadow">صالح & رزان</span>
+        <span class="text-xs font-bold text-burgundy-deep mt-1 tracking-widest">انقر لفتح الدعوة</span>
+      </div>
+      <p class="mt-4 text-gold-light text-base tracking-wider font-calligraphy drop-shadow-[0_2px_10px_rgba(212,175,55,0.6)] animate-pulse">
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== بطاقة الدعوة الرسمية ==================== -->
+  <main class="relative z-20 max-w-4xl mx-auto px-4 py-12 sm:px-6 sm:py-20">
+    <div class="royal-border relative rounded-3xl bg-gradient-to-b from-burgundy-velvet/90 via-burgundy-deep/95 to-burgundy-darkest p-6 sm:p-12 overflow-hidden backdrop-blur-md">
+      
+      <!-- إطارات زخرفية -->
+      <div class="pointer-events-none absolute inset-3 rounded-2xl border border-gold/35 sm:inset-5"></div>
+      <div class="pointer-events-none absolute inset-5 rounded-xl border border-gold/20 sm:inset-7"></div>
+
+      <!-- نصوص الدعوة الترحيبية -->
+      <div class="text-center relative z-20 mb-8 sm:mb-12">
+        <p class="font-serif-ar text-gold-light text-xl sm:text-2xl drop-shadow">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="font-serif-ar text-gold-light/85 text-sm sm:text-base mt-2">«وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً»</p>
+        
+        <div class="my-6 flex items-center justify-center gap-3">
+          <span class="h-px w-24 bg-gradient-to-l from-gold via-gold/60 to-transparent"></span>
+          <span class="text-gold text-xl drop-shadow-[0_0_8px_rgba(212,175,55,0.8)]">❖</span>
+          <span class="h-px w-24 bg-gradient-to-r from-gold via-gold/60 to-transparent"></span>
+        </div>
+
+        <p class="font-serif-ar text-gold-light text-lg sm:text-xl">يتشرف الداعون بدعوتكم لحضور حفل زفاف</p>
+        
+        <!-- أسماء العروسين -->
+        <div class="my-6">
+          <h1 class="text-gold-foil font-calligraphy text-5xl sm:text-7xl font-bold leading-relaxed">
+            صالح <span class="text-gold-light text-4xl sm:text-6xl">&</span> رزان
+          </h1>
+          <p class="font-serif-ar text-gold-light/80 text-sm sm:text-base mt-1">العريس: صالح &nbsp;|&nbsp; العروس: رزان</p>
+        </div>
+
+        <p class="font-serif-ar text-gold-light/95 max-w-lg mx-auto text-base sm:text-lg leading-relaxed">
+          حضوركم يُبهج قلوبنا ويزيد ليلتنا نوراً وسروراً، ويسعدنا مشاركتكم فرحتنا بهذه الليلة المباركة.
+        </p>
+      </div>
+
+      <!-- ==================== صورة العروسين الحية والعد التنازلي ==================== -->
+      <div class="relative rounded-2xl overflow-hidden border border-gold/60 shadow-[0_20px_60px_rgba(0,0,0,0.8)] my-8 sm:my-12">
+        <div class="relative h-[580px] sm:h-[660px] w-full overflow-hidden bg-burgundy-darkest">
+          <img 
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80" 
+            alt="صالح ورزان" 
+            class="animate-living-portrait absolute inset-0 w-full h-full object-cover object-[50%_15%]"
+          />
+          <div class="absolute inset-0 bg-gradient-to-b from-burgundy-darkest/90 via-burgundy-velvet/35 to-burgundy-darkest/95"></div>
+          
+          <div class="relative z-10 h-full flex flex-col justify-between p-6 sm:p-10 text-center">
+            <div>
+              <p class="font-serif-ar text-gold-light text-base sm:text-lg">بمشيئة الله تعالى يُقام الحفل في</p>
+              <h2 class="text-gold-foil font-serif-ar text-3xl sm:text-5xl font-bold mt-2">يوم الخميس — 10 ديسمبر 2026</h2>
+              <div class="mt-3 inline-block rounded-full border border-gold/40 bg-burgundy-darkest/80 px-5 py-1.5 text-gold-light text-sm sm:text-base backdrop-blur-md shadow-lg">
+                الساعة 8:00 مساءً
+              </div>
+            </div>
+
+            <!-- بطاقات العد التنازلي -->
+            <div class="w-full max-w-xl mx-auto rounded-2xl border border-gold/60 bg-burgundy-darkest/90 p-4 sm:p-6 backdrop-blur-md shadow-2xl">
+              <p class="text-gold-light font-serif-ar text-sm sm:text-base mb-3 drop-shadow">المتبقي على الليلة الميمونة</p>
+              <div class="grid grid-cols-4 gap-2 sm:gap-4">
+                <div class="rounded-xl border border-gold/40 bg-burgundy-velvet/85 p-2 sm:p-3 text-center shadow">
+                  <span id="days" class="text-gold-foil text-2xl sm:text-4xl font-bold block">00</span>
+                  <span class="text-gold-light/90 text-xs sm:text-sm font-medium">أيام</span>
+                </div>
+                <div class="rounded-xl border border-gold/40 bg-burgundy-velvet/85 p-2 sm:p-3 text-center shadow">
+                  <span id="hours" class="text-gold-foil text-2xl sm:text-4xl font-bold block">00</span>
+                  <span class="text-gold-light/90 text-xs sm:text-sm font-medium">ساعات</span>
+                </div>
+                <div class="rounded-xl border border-gold/40 bg-burgundy-velvet/85 p-2 sm:p-3 text-center shadow">
+                  <span id="minutes" class="text-gold-foil text-2xl sm:text-4xl font-bold block">00</span>
+                  <span class="text-gold-light/90 text-xs sm:text-sm font-medium">دقائق</span>
+                </div>
+                <div class="rounded-xl border border-gold/40 bg-burgundy-velvet/85 p-2 sm:p-3 text-center shadow">
+                  <span id="seconds" class="text-gold-foil text-2xl sm:text-4xl font-bold block">00</span>
+                  <span class="text-gold-light/90 text-xs sm:text-sm font-medium">ثوانٍ</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== إرسال التهنئة ==================== -->
+      <div class="max-w-xl mx-auto mt-10">
+        <div class="rounded-2xl border border-gold/45 bg-burgundy-darkest/70 p-6 sm:p-8 backdrop-blur-sm">
+          <div class="w-12 h-12 mx-auto rounded-full border border-gold/60 flex items-center justify-center text-gold mb-4 shadow-[0_0_15px_rgba(212,175,55,0.4)]">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-gold-foil font-calligraphy text-2xl sm:text-3xl font-bold text-center mb-4">اكتب تهنئة للعروسين</h3>
+          
+          <form id="rsvpForm" onsubmit="submitRsvp(event)" class="space-y-4">
+            <div>
+              <label class="block text-gold-light/95 text-sm mb-1 font-medium">الاسم الكريم</label>
+              <input id="guestName" type="text" required placeholder="أدخل اسمك الكريم" class="w-full rounded-xl border border-gold/40 bg-burgundy-velvet/60 px-4 py-2 text-sm text-gold-light placeholder-gold-light/40 focus:border-gold focus:outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-gold-light/95 text-sm mb-1 font-medium">التهنئة</label>
+              <textarea id="congratsText" rows="3" required placeholder="اكتب تهنئتك ودعواتك لصالح ورزان..." class="w-full rounded-xl border border-gold/40 bg-burgundy-velvet/60 px-4 py-2 text-sm text-gold-light placeholder-gold-light/40 focus:border-gold focus:outline-none resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full rounded-xl border border-gold bg-gradient-to-r from-gold-deep via-gold to-gold-light py-2.5 text-burgundy-darkest font-bold shadow hover:opacity-95 transition-opacity">
+              إرسال التهنئة عبر واتساب
+            </button>
+            <p id="rsvpSuccess" class="hidden text-center text-sm font-bold text-gold-light mt-2 animate-pulse">
+              ✓ جاري تحويلك إلى واتساب لإرسال تهنئتكم الكريمة...
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <!-- تذييل الصفحة -->
+      <footer class="mt-12 text-center border-t border-gold/25 pt-6">
+        <p class="font-calligraphy text-gold-light/80 text-xl drop-shadow">دامـت ديـاركـم عـامـرة بـالأفـراح والـمـسـرات</p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ==================== الوظائف البرمجية والتفاعلية والإضاءة ==================== -->
+  <script>
+    // 1. فتح الستائر المخملية الملكية مع وميض ضوئي ذهبي
+    function openCurtains() {
+      const container = document.getElementById('curtainContainer');
+      const flare = document.getElementById('curtainFlare');
+      container.classList.add('curtain-opened');
+      flare.style.opacity = '1';
+      setTimeout(() => {
+        container.style.display = 'none';
+      }, 1600);
+    }
+
+    // 2. تتبع حركة الفأرة واللمس للإضاءة التفاعلية (Interactive Candlelight & Spotlight Glow)
+    const root = document.documentElement;
+    let targetX = window.innerWidth / 2;
+    let targetY = window.innerHeight * 0.35;
+    let currentX = targetX;
+    let currentY = targetY;
+
+    function onPointerMove(x, y) {
+      targetX = x;
+      targetY = y;
+    }
+
+    window.addEventListener('mousemove', (e) => onPointerMove(e.clientX, e.clientY));
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) {
+        onPointerMove(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    // تنعيم حركة الإضاءة بسلاسة 60 إطاراً في الثانية
+    function animateLighting() {
+      currentX += (targetX - currentX) * 0.08;
+      currentY += (targetY - currentY) * 0.08;
+      root.style.setProperty('--light-x', `${currentX.toFixed(1)}px`);
+      root.style.setProperty('--light-y', `${currentY.toFixed(1)}px`);
+      requestAnimationFrame(animateLighting);
+    }
+    animateLighting();
+
+    // 3. كانفاس جزيئات البوكيه الذهبية المشعة والمتطايرة
+    const canvas = document.getElementById('bokehCanvas');
+    const ctx = canvas.getContext('2d');
+    let width, height;
+    const particles = [];
+
+    function resize() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    class BokehParticle {
+      constructor() { this.reset(); }
+      reset() {
+        this.x = Math.random() * width;
+        this.y = height + Math.random() * 60;
+        this.radius = Math.random() * 3.5 + 1.2;
+        this.speedY = Math.random() * 0.8 + 0.3;
+        this.speedX = (Math.random() - 0.5) * 0.4;
+        this.alpha = Math.random() * 0.65 + 0.25;
+        this.hue = Math.random() * 18 + 38;
+      }
+      update() {
+        this.y -= this.speedY;
+        this.x += this.speedX;
+        if (this.y < -30) this.reset();
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+        ctx.fillStyle = `hsla(${this.hue}, 90%, 65%, ${this.alpha})`;
+        ctx.shadowBlur = 18;
+        ctx.shadowColor = '#D4AF37';
+        ctx.fill();
+      }
+    }
+
+    for (let i = 0; i < 45; i++) {
+      particles.push(new BokehParticle());
+    }
+
+    function renderBokeh() {
+      ctx.clearRect(0, 0, width, height);
+      for (let i = 0; i < particles.length; i++) {
+        particles[i].update();
+        particles[i].draw();
+      }
+      requestAnimationFrame(renderBokeh);
+    }
+    renderBokeh();
+
+    // 4. العد التنازلي المباشر حتى موعد الزفاف (10 ديسمبر 2026 - 8:00 مساءً)
+    const targetDate = new Date('2026-12-10T20:00:00+03:00').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const difference = targetDate - now;
+
+      if (difference <= 0) {
+        document.getElementById('days').innerText = '00';
+        document.getElementById('hours').innerText = '00';
+        document.getElementById('minutes').innerText = '00';
+        document.getElementById('seconds').innerText = '00';
+        return;
+      }
+
+      const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+      document.getElementById('days').innerText = String(days).padStart(2, '0');
+      document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+      document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // 5. إرسال التهنئة مباشرة إلى واتساب (+973 36328563)
+    function submitRsvp(e) {
+      e.preventDefault();
+      
+      const guestName = document.getElementById('guestName').value.trim();
+      const congratsText = document.getElementById('congratsText').value.trim();
+      const phoneNumber = '97336328563';
+
+      const message = `تهنئة زفاف صالح ورزان 💍✨\n\nالاسم: ${guestName}\nالتهنئة:\n${congratsText}`;
+      const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+      document.getElementById('rsvpSuccess').classList.remove('hidden');
+      window.open(whatsappUrl, '_blank');
+    }
+  </script>
+</body>
+</html>
